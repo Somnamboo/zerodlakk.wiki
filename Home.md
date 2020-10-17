@@ -1,1 +1,1 @@
-Welcome to the zerodlakk wiki!
+Welcome
